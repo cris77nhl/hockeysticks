@@ -1,0 +1,6 @@
+@HockeySticksBackend_HostAddress = http://localhost:5032
+
+GET {{HockeySticksBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
